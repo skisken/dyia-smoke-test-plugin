@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "test-plugin",
+  "description": "Smoke-test plugin. Validates filesystem MCP via ${user_config.vault_path}, skill auto-discovery, $ARGUMENTS substitution, CLAUDE.md auto-load, monitor presence.",
+  "version": "0.0.1",
+  "author": {
+    "name": "Sawyer Kisken",
+    "email": "sawyerkisken@gmail.com"
+  },
+  "userConfig": {
+    "vault_path": {
+      "type": "string",
+      "title": "Smoke-test vault path",
+      "description": "Absolute path to ~/dev/smoke-test-vault (or wherever you placed it). Used to scope the bundled filesystem MCP server."
+    }
+  }
+}

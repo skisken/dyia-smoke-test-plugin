@@ -1,0 +1,17 @@
+{
+  "name": "skisken-smoke-test",
+  "metadata": {
+    "description": "Smoke-test marketplace for validating Cowork desktop plugin install + filesystem MCP + skill invocation. Throwaway."
+  },
+  "owner": {
+    "name": "Sawyer Kisken",
+    "email": "sawyerkisken@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "test-plugin",
+      "source": "./plugins/test-plugin",
+      "description": "Single-skill smoke-test plugin: reads from a configured vault, writes a result, archives the source file."
+    }
+  ]
+}

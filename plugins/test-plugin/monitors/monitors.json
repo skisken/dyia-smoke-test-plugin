@@ -1,0 +1,8 @@
+[
+  {
+    "name": "smoke-test-watch",
+    "command": "echo \"smoke-test monitor heartbeat at $(date)\"",
+    "description": "Smoke-test monitor — verifies whether Cowork desktop honors the monitors/ plugin component. If you see periodic heartbeat lines as notifications during a session, monitors are supported.",
+    "when": "always"
+  }
+]
